@@ -1,5 +1,5 @@
 const config = {
-  title: "Abhijit Zende | AI Enthusiast",
+  title: "Inamul | AI Enthusiast",
   description: {
     long: "Explore the portfolio of Abhijit, a Computer Science Engineer with 1.5 year experience in Devlopment, DevOps & Database management with hands-on experience in deploying & automating workflows, & collaborating with foreign clients. Strong analytical skills, effective communication, and a team-oriented approach to driving process improvements and delivering results.",
     short:
@@ -7,10 +7,10 @@ const config = {
   },
   keywords: [
     "Abhijit",
-    "Abhijit Zende",
+    "Inamul",
     "abhijitzende",
     "abhijitzende.com",
-    "Abhijit Zende portfolio",
+    "Inamul portfolio",
     "portfolio",
     "DevOps",
     "Devlopment",
@@ -30,19 +30,19 @@ const config = {
     "AIOps",
     "Azure",
   ],
-  author: "Abhijit Zende",
-  email: "abhijitzende75@gmail.com",
-  site: "https://abhijitzende.com",
+  author: "Inamul",
+  email: "inamul2020@gmail.com",
+  site: "https://inaumul.com",
 
   get ogImg() {
     return this.site + "/assets/seo/og-image.png";
   },
   social: {
-    twitter: "https://x.com/_Abhi_Speaks/",
-    linkedin: "https://www.linkedin.com/in/zende-abhijit/",
-    instagram: "https://www.instagram.com/_.celestial_abhi._/",
-    facebook: "https://www.facebook.com/profile.php?id=100010029821759",
-    github: "https://github.com/Abhiz2411/",
+    twitter: "https://x.com/sinu.sus",
+    linkedin: "https://www.linkedin.com/in/sinu.sus",
+    instagram: "https://www.instagram.com/sinu.sus",
+    facebook: "https://www.facebook.com/sinu.sus",
+    github: "https://github.com/Inamul9",
   },
 };
 export { config };

@@ -1,14 +1,14 @@
-![Portfolio Preview](https://github.com/Abhiz2411/3D-interactive-portfolio/blob/main/public/assets/seo/og-image.png?raw=true)
+![Portfolio Preview](https://github.com/luciferofx/blob/main/public/assets/seo/og-image.png?raw=true)
 
 # 🚀 My Portfolio Website
 
 Welcome to the repository for my personal portfolio website! 🎉 This project is a culmination of creativity, technology, and my dedication to showcasing my skills, projects, and personality in a visually stunning and interactive manner.
 
-### Live preview: https://www.abhijitzende.com/
+### Live preview: https://www.luciferofx.com/
 
-![Preview](https://github.com/Abhiz2411/3D-interactive-portfolio/blob/main/public/assets/preview_video.gif?raw=true)
+![Preview](https://github.com/luciferofx/blob/main/public/assets/preview_video.gif?raw=true)
 
-https://github.com/Abhiz2411/3D-interactive-portfolio/blob/main/preview_video.mp4
+https://github.com/luciferofx/blob/main/preview_video.mp4
 
 This project is **inspired** by the amazing work of [Naresh Khatri](https://github.com/Naresh-Khatri/Portfolio). His innovative approach to web design and attention to detail has been a huge influence. Thank you, Naresh! 🙏
 
@@ -49,7 +49,7 @@ The portfolio website is built using the following tools and technologies:
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/Abhiz2411/3D-interactive-portfolio.git
+   git clone https://github.com/luciferofx.git
    ```
 
 2. Navigate to the project directory:
@@ -68,7 +68,7 @@ The portfolio website is built using the following tools and technologies:
    touch .env.local
 
    # Add your Resend API key
-   RESEND_API_KEY=your_resend_api_key_here
+   RESEND_API_KEY=re_NfwbmdBC_HkyQHzSf8S4jUjB8yJBvgQHW
    ```
 
 5. Start the development server:
@@ -83,7 +83,7 @@ The portfolio website is built using the following tools and technologies:
 
 ## 🚀 Deployment
 
-This project is deployed using **Vercel** for its blazing-fast performance and ease of use. You can view the live site [here](https://www.abhijitzende.com/).
+This project is deployed using **Vercel** for its blazing-fast performance and ease of use. You can view the live site [here](https://www.luciferofx.com/).
 
 ### Setting up Resend API on Vercel
 
